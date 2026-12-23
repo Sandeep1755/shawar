@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team | The People Behind Our Strength | Shawar Chemicals</title>
+  <meta name="description" content="Meet the dedicated leadership and specialists behind Shawar Chemicals driving quality, innovation, relationship management, HR, procurement, and market growth across India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #202227;
+      font-family: 'Plus Jakarta Sans', Poppins, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sc-container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 clamp(14px, 2vw, 28px);
+    }
+
+    /* =========================================================
+       Shawar Chemicals — Luxury Top Navigation Header
+    ========================================================= */
+    .sc-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid #ece7df;
+      box-shadow: 0 4px 24px rgba(18, 22, 30, 0.05);
+      font-family: 'Plus Jakarta Sans', Poppins, Arial, sans-serif;
+    }
+
+    .sc-header__inner {
+      max-width: 1440px;
+      min-height: 86px;
+      margin: 0 auto;
+      padding: 12px clamp(16px, 3vw, 40px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .sc-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: #1f2228;
+      flex-shrink: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .sc-brand:hover {
+      opacity: 0.9;
+    }
+
+    .sc-brand__logo {
+      width: 54px;
+      height: 58px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .sc-brand__divider {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(180deg, transparent, #d5cbbd, transparent);
+    }
+
+    .sc-brand__text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sc-brand__name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(23px, 2.2vw, 31px);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: #181a1f;
+    }
+
+    .sc-brand__tagline {
+      margin-top: 3px;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: #77716a;
+    }
+
+    .sc-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(18px, 2.1vw, 32px);
+    }
+
+    .sc-nav__link,
+    .sc-dropdown__trigger {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 2px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 500;
+      color: #2f333b;
+      text-decoration: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .sc-nav__link::after,
+    .sc-dropdown__trigger::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 2px;
+      width: 100%;
+      height: 2px;
+      border-radius: 2px;
+      background: #b87938;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sc-nav__link:hover,
+    .sc-nav__link.is-active,
+    .sc-dropdown__trigger:hover,
+    .sc-dropdown__trigger.is-active,
+    .sc-dropdown.is-open .sc-dropdown__trigger {
+      color: #9e6122;
+    }
+
+    .sc-nav__link:hover::after,
+    .sc-nav__link.is-active::after,
+    .sc-dropdown__trigger:hover::after,
+    .sc-dropdown__trigger.is-active::after,
+    .sc-dropdown.is-open .sc-dropdown__trigger::after {
+      transform: scaleX(1);
+    }
+
+    .sc-dropdown {
+      position: relative;
+    }
+
+    .sc-dropdown__chevron {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.24s ease;
+    }
+
+    .sc-dropdown.is-open .sc-dropdown__chevron {
+      transform: rotate(180deg);
+    }
+
+    .sc-dropdown__menu {
+      position: absolute;
+      top: calc(100% + 14px);
+      left: 50%;
+      min-width: 265px;
+      padding: 10px;
+      background: #ffffff;
+      border: 1px solid #eae4da;
+      border-radius: 14px;
+      box-shadow: 0 20px 44px rgba(18, 22, 30, 0.12);
+      opacity: 0;
+      visibility: hidden;
+      transform: translate(-50%, 8px);
+      transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s;
+      z-index: 1200;
+    }
+
+    .sc-dropdown__menu::before {
+      content: "";
+      position: absolute;
+      top: -16px;
+      left: 0;
+      right: 0;
+      height: 16px;
+    }
+
+    .sc-dropdown.is-open .sc-dropdown__menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    .sc-dropdown__item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 11px 14px;
+      border-radius: 9px;
+      text-decoration: none;
+      transition: background-color 0.18s ease;
+    }
+
+    .sc-dropdown__item:hover,
+    .sc-dropdown__item:focus-visible {
+      background: #f9f5ef;
+      outline: none;
+    }
+
+    .sc-dropdown__title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #22252b;
+    }
+
+    .sc-dropdown__desc {
+      font-size: 11.5px;
+      color: #7c756e;
+    }
+
+    .sc-dropdown__item:hover .sc-dropdown__title {
+      color: #9e6122;
+    }
+
+    .sc-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .sc-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c68746 0%, #a56728 100%);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(184, 121, 56, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .sc-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(184, 121, 56, 0.36);
+      filter: brightness(1.04);
+    }
+
+    .sc-cta__arrow {
+      width: 15px;
+      height: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .sc-cta:hover .sc-cta__arrow {
+      transform: translateX(3px);
+    }
+
+    .sc-menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid #e6dfd4;
+      background: #ffffff;
+      color: #262930;
+      cursor: pointer;
+    }
+
+    .sc-menu-toggle__bars {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      width: 20px;
+    }
+
+    .sc-menu-toggle__bars span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform 0.25s ease, opacity 0.2s ease;
+    }
+
+    .sc-mobile-panel {
+      display: none;
+      border-top: 1px solid #eee9e1;
+      background: #ffffff;
+      padding: 16px clamp(16px, 4vw, 32px) 22px;
+    }
+
+    .sc-mobile-panel.is-open {
+      display: block;
+    }
+
+    .sc-mobile-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sc-mobile-nav__link,
+    .sc-mobile-accordion__trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 12px 10px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 500;
+      color: #252830;
+      text-decoration: none;
+      background: none;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .sc-mobile-nav__link:hover,
+    .sc-mobile-accordion__trigger:hover {
+      background: #f9f5ef;
+      color: #9e6122;
+    }
+
+    .sc-mobile-accordion__list {
+      display: none;
+      flex-direction: column;
+      padding: 4px 0 8px 14px;
+      gap: 2px;
+    }
+
+    .sc-mobile-accordion.is-open .sc-mobile-accordion__list {
+      display: flex;
+    }
+
+    .sc-mobile-accordion.is-open .sc-dropdown__chevron {
+      transform: rotate(180deg);
+    }
+
+    .sc-mobile-accordion__link {
+      padding: 9px 12px;
+      font-size: 14px;
+      color: #555a63;
+      text-decoration: none;
+      border-left: 2px solid #eadfd0;
+    }
+
+    .sc-mobile-accordion__link:hover {
+      color: #9e6122;
+      border-left-color: #b87938;
+    }
+
+    .sc-mobile-cta-wrap {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid #f0ebe3;
+    }
+
+    .sc-mobile-cta-wrap .sc-cta {
+      width: 100%;
+      justify-content: center;
+    }
+
+    @media (max-width: 1060px) {
+      .sc-nav,
+      .sc-actions .sc-cta {
+        display: none;
+      }
+
+      .sc-menu-toggle {
+        display: inline-flex;
+      }
+
+      .sc-brand__divider {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .sc-header__inner {
+        min-height: 74px;
+      }
+
+      .sc-brand__logo {
+        width: 44px;
+        height: 48px;
+      }
+
+      .sc-brand__name {
+        font-size: 21px;
+      }
+
+      .sc-brand__tagline {
+        font-size: 10.5px;
+      }
+    }
+
+    /* =========================================================
+       1. Our Team Diagonal Split Hero
+    ========================================================= */
+    .sc-team-hero {
+      position: relative;
+      width: 100%;
+      min-height: clamp(430px, 42vw, 520px);
+      background:
+        radial-gradient(circle at 12% 24%, rgba(255, 255, 255, 0.94) 0%, rgba(246, 239, 229, 0) 48%),
+        linear-gradient(125deg, #fbf7f0 0%, #f3eadc 55%, #ede1cf 100%);
+      border-bottom: 1px solid #e6dac8;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .sc-team-hero__container {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: clamp(46px, 5vw, 76px) clamp(14px, 2vw, 28px);
+    }
+
+    .sc-team-hero__left {
+      max-width: 540px;
+    }
+
+    .sc-team-hero__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8f5722;
+      margin-bottom: 14px;
+    }
+
+    .sc-team-hero__eyebrow::after {
+      content: "";
+      width: 54px;
+      height: 1.5px;
+      background: #bb7c3c;
+    }
+
+    .sc-team-hero__title {
+      margin: 0 0 14px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(34px, 3.8vw, 52px);
+      font-weight: 700;
+      line-height: 1.09;
+      color: #16181d;
+    }
+
+    .sc-team-hero__desc {
+      margin: 0 0 24px;
+      padding: 14px 18px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(187, 124, 60, 0.25);
+      border-left: 3.5px solid #bb7c3c;
+      border-radius: 8px;
+      font-size: 15px;
+      line-height: 1.66;
+      color: #3a342c;
+    }
+
+    .sc-team-hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .sc-btn-cream {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      background: #ffffff;
+      color: #3a2d1f;
+      border: 1px solid #d9c3a5;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sc-btn-cream:hover {
+      border-color: #bb7c3c;
+      color: #8f5722;
+      transform: translateY(-2px);
+    }
+
+    .sc-team-hero__media {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 57%;
+      height: 100%;
+      z-index: 1;
+      background: linear-gradient(160deg, #e5bf8c 0%, #c48744 52%, #e8c798 100%);
+      clip-path: polygon(16% 0, 100% 0, 100% 100%, 0% 100%);
+    }
+
+    .sc-team-hero__img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      clip-path: polygon(calc(16% + 7px) 0, 100% 0, 100% 100%, 7px 100%);
+    }
+
+    .sc-hero-seal {
+      position: absolute;
+      right: 26px;
+      bottom: 22px;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      padding: 11px 16px;
+      background: rgba(25, 23, 20, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(215, 169, 108, 0.58);
+      border-radius: 10px;
+      color: #ffffff;
+    }
+
+    .sc-hero-seal__top {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e4b67d;
+    }
+
+    .sc-hero-seal__bot {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    @media (max-width: 980px) {
+      .sc-team-hero {
+        display: block;
+        min-height: auto;
+      }
+
+      .sc-team-hero__media {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        clip-path: none;
+        border-top: 5px solid #c48744;
+      }
+
+      .sc-team-hero__img {
+        clip-path: none;
+      }
+    }
+
+    /* =========================================================
+       2. Team Section Heading Band
+    ========================================================= */
+    .sc-team-band-head {
+      width: 100%;
+      padding: clamp(42px, 4.8vw, 60px) 20px clamp(30px, 3.6vw, 44px);
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.85) 0%, transparent 70%),
+        linear-gradient(180deg, #faf6ef 0%, #f5ede1 100%);
+      border-bottom: 1px solid #eadfce;
+    }
+
+    .sc-team-band-head__flank {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(14px, 2.4vw, 34px);
+      max-width: 980px;
+      margin: 0 auto 10px;
+    }
+
+    .sc-team-band-head__line {
+      flex: 1;
+      max-width: 180px;
+      height: 1px;
+      background: #d2b48c;
+    }
+
+    .sc-team-band-head__title {
+      margin: 0;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(30px, 3.2vw, 44px);
+      font-weight: 700;
+      color: #181a1f;
+    }
+
+    .sc-team-band-head__sub {
+      margin: 0;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16.5px;
+      font-style: italic;
+      color: #7d4a1d;
+    }
+
+    /* =========================================================
+       3. Alternating Diagonal-Split Team Member Cards
+    ========================================================= */
+    .sc-team-list-wrap {
+      width: 100%;
+      background: #fdfbf8;
+      padding: clamp(36px, 4.5vw, 56px) 0 clamp(54px, 6vw, 80px);
+    }
+
+    .sc-team-stack {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(22px, 2.6vw, 30px);
+    }
+
+    .sc-member-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 35% 65%;
+      min-height: 315px;
+      background: linear-gradient(135deg, #fcf9f3 0%, #f5eee2 100%);
+      border: 1.5px solid #d9c29e;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 14px 34px rgba(28, 22, 14, 0.065);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .sc-member-card:hover {
+      transform: translateY(-4px);
+      border-color: #bb7c3c;
+      box-shadow: 0 22px 44px rgba(32, 24, 16, 0.11);
+    }
+
+    .sc-member-card__media {
+      position: relative;
+      z-index: 2;
+      background: linear-gradient(160deg, #e5bf8c 0%, #c48744 52%, #e8c798 100%);
+      overflow: hidden;
+    }
+
+    .sc-member-card--photo-left .sc-member-card__media {
+      clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);
+    }
+
+    .sc-member-card--photo-left .sc-member-card__img {
+      clip-path: polygon(0 0, calc(100% - 7px) 0, calc(88% - 7px) 100%, 0 100%);
+    }
+
+    .sc-member-card--photo-right {
+      grid-template-columns: 65% 35%;
+    }
+
+    .sc-member-card--photo-right .sc-member-card__media {
+      order: 2;
+      clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .sc-member-card--photo-right .sc-member-card__img {
+      clip-path: polygon(calc(12% + 7px) 0, 100% 0, 100% 100%, 7px 100%);
+    }
+
+    .sc-member-card--photo-right .sc-member-card__body {
+      order: 1;
+    }
+
+    .sc-member-card__img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 14%;
+      transition: transform 0.4s ease;
+    }
+
+    .sc-member-card:hover .sc-member-card__img {
+      transform: scale(1.03);
+    }
+
+    .sc-member-card__body {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(24px, 3vw, 38px) clamp(24px, 3.6vw, 48px);
+    }
+
+    .sc-member-card__meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 10px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8f5722;
+    }
+
+    .sc-member-card__idx {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 9px;
+      background: linear-gradient(135deg, #c68746 0%, #9f6327 100%);
+      color: #ffffff;
+      border-radius: 999px;
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+    }
+
+    .sc-member-card__name {
+      margin: 0 0 6px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(25px, 2.4vw, 33px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #161a26;
+    }
+
+    .sc-member-card__role {
+      margin: 0 0 12px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.015em;
+      color: #9a5b21;
+    }
+
+    .sc-member-card__rule {
+      width: 52px;
+      height: 2px;
+      background: #bb7c3c;
+      margin-bottom: 14px;
+    }
+
+    .sc-member-card__bio {
+      margin: 0;
+      font-size: 14.8px;
+      line-height: 1.66;
+      color: #3a342c;
+    }
+
+    @media (max-width: 820px) {
+      .sc-member-card,
+      .sc-member-card--photo-right {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .sc-member-card__media,
+      .sc-member-card--photo-left .sc-member-card__media,
+      .sc-member-card--photo-right .sc-member-card__media {
+        order: 1;
+        clip-path: none;
+        border-radius: 5px 5px 0 0;
+        border-bottom: 5px solid #c48744;
+        height: 310px;
+      }
+
+      .sc-member-card--photo-left .sc-member-card__img,
+      .sc-member-card--photo-right .sc-member-card__img {
+        clip-path: none;
+      }
+
+      .sc-member-card--photo-right .sc-member-card__body {
+        order: 2;
+      }
+    }
+
+    /* =========================================================
+       3B. Our Culture & Shared Commitment (4 Pillars)
+    ========================================================= */
+    .sc-team-values {
+      width: 100%;
+      background:
+        radial-gradient(circle at 80% 18%, rgba(255, 255, 255, 0.7) 0%, transparent 48%),
+        linear-gradient(180deg, #faf6ef 0%, #f3eadc 100%);
+      border-top: 1px solid #e6dac8;
+      padding: clamp(54px, 6vw, 78px) 0;
+    }
+
+    .sc-team-values__sub {
+      margin: 0 auto 34px;
+      max-width: 680px;
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #5b5349;
+    }
+
+    .sc-values-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .sc-value-card {
+      padding: 26px 22px;
+      background: #ffffff;
+      border: 1px solid #e4d6c1;
+      border-top: 3px solid #bb7c3c;
+      border-radius: 12px;
+      box-shadow: 0 10px 26px rgba(28, 22, 14, 0.045);
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+    }
+
+    .sc-value-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 34px rgba(32, 24, 16, 0.09);
+    }
+
+    .sc-value-card__icon {
+      width: 46px;
+      height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: #faf6ef;
+      border: 1px solid #e4d6c1;
+      color: #9e5f24;
+      margin-bottom: 14px;
+    }
+
+    .sc-value-card__title {
+      margin: 0 0 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: #181a1f;
+    }
+
+    .sc-value-card__desc {
+      margin: 0;
+      font-size: 13.8px;
+      line-height: 1.62;
+      color: #4f4840;
+    }
+
+    .sc-reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .sc-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1020px) {
+      .sc-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .sc-values-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================================================
+       4. Let's Build Stronger, Together Closing Band (Parallax)
+    ========================================================= */
+    .sc-team-closing {
+      position: relative;
+      width: 100%;
+      background-color: #211b15;
+      background-image:
+        radial-gradient(ellipse at 50% 50%, rgba(187, 124, 60, 0.22) 0%, rgba(20, 16, 12, 0) 64%),
+        linear-gradient(135deg, rgba(20, 16, 12, 0.82) 0%, rgba(30, 22, 16, 0.78) 100%),
+        url('assets/enquiry-building-bg.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #ffffff;
+      border-top: 1px solid rgba(226, 180, 124, 0.32);
+      padding: clamp(56px, 6vw, 84px) 0;
+      text-align: center;
+    }
+
+    @media (max-width: 1024px) {
+      .sc-team-closing {
+        background-attachment: scroll;
+      }
+    }
+
+    .sc-team-closing__title {
+      margin: 0 0 12px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(29px, 3.1vw, 44px);
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .sc-team-closing__desc {
+      margin: 0 auto 24px;
+      max-width: 660px;
+      font-size: 15.5px;
+      line-height: 1.68;
+      color: rgba(246, 239, 228, 0.9);
+    }
+
+    .sc-team-closing__actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .sc-team-closing__signoff {
+      margin: 0;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 15px;
+      font-style: italic;
+      color: #e4b67d;
+    }
+
+    .sc-btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      background: linear-gradient(135deg, #c68746 0%, #9f6327 100%);
+      color: #ffffff;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      box-shadow: 0 10px 22px rgba(159, 99, 39, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .sc-btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(159, 99, 39, 0.34);
+    }
+
+    /* =========================================================
+       5. Luxury Footer with #70471d Bottom Bar
+    ========================================================= */
+    .sc-footer {
+      position: relative;
+      width: 100%;
+      font-family: 'Plus Jakarta Sans', Poppins, Arial, sans-serif;
+      color: #2b2118;
+      background: #efe6d7;
+      border-top: 1px solid #d5bf9e;
+      overflow: hidden;
+    }
+
+    .sc-footer__surface {
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(255, 251, 244, 0.88) 0%, rgba(242, 230, 211, 0.84) 55%, rgba(232, 216, 192, 0.88) 100%),
+        url('assets/footer-bg.jpg');
+      background-size: cover;
+      background-position: center center;
+    }
+
+    .sc-footer__main {
+      position: relative;
+      z-index: 2;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: clamp(46px, 5.5vw, 68px) clamp(16px, 3vw, 44px) clamp(36px, 4.5vw, 54px);
+      display: grid;
+      grid-template-columns: 1.15fr 1fr 0.95fr 0.9fr;
+    }
+
+    .sc-footer__col {
+      padding: 4px clamp(18px, 2.2vw, 32px);
+      border-right: 1px solid rgba(154, 114, 68, 0.4);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sc-footer__col:first-child {
+      padding-left: 0;
+    }
+
+    .sc-footer__col:last-child {
+      padding-right: 0;
+      border-right: 0;
+    }
+
+    .sc-footer__brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      margin-bottom: 16px;
+    }
+
+    .sc-footer__logo {
+      width: 68px;
+      height: 68px;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .sc-footer__brand-title {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #6e3f16;
+    }
+
+    .sc-footer__brand-sub {
+      display: block;
+      margin-top: 4px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #5e4b3a;
+    }
+
+    .sc-footer__tagline {
+      margin: 0 0 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(22px, 1.9vw, 27px);
+      font-weight: 700;
+      color: #6e3f16;
+      line-height: 1.15;
+    }
+
+    .sc-footer__about {
+      margin: 0 0 18px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #3d3126;
+      max-width: 280px;
+    }
+
+    .sc-footer__brand-rule {
+      width: 68px;
+      height: 1.5px;
+      background: #9e6b35;
+      margin-bottom: 18px;
+    }
+
+    .sc-footer__hours-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #6e3f16;
+    }
+
+    .sc-footer__hours-text {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #2b2118;
+    }
+
+    .sc-footer__heading {
+      margin: 0 0 12px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(20px, 1.7vw, 24px);
+      font-weight: 700;
+      color: #6e3f16;
+      line-height: 1.2;
+    }
+
+    .sc-footer__underline {
+      width: 56px;
+      height: 1.5px;
+      background: #9e6b35;
+      margin-bottom: 22px;
+    }
+
+    .sc-footer__info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .sc-footer__info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #2b2118;
+    }
+
+    .sc-footer__icon {
+      color: #7d4a1d;
+      display: inline-flex;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .sc-footer__link {
+      color: #2b2118;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .sc-footer__link:hover {
+      color: #8f5722;
+    }
+
+    .sc-footer__services {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .sc-footer__service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #2b2118;
+      text-decoration: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sc-footer__service-link:hover {
+      color: #8f5722;
+      transform: translateX(3px);
+    }
+
+    .sc-footer__col-rule {
+      width: 100%;
+      height: 1px;
+      background: rgba(154, 114, 68, 0.4);
+      margin: 26px 0 22px;
+    }
+
+    .sc-footer__bottom {
+      position: relative;
+      z-index: 2;
+      background: #70471d;
+      border-top: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+    }
+
+    .sc-footer__bottom-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 15px clamp(16px, 3vw, 44px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .sc-footer__copy {
+      margin: 0;
+      font-size: 14px;
+      color: #ffffff;
+    }
+
+    .sc-footer__socials {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .sc-footer__social {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      color: #ffffff;
+      text-decoration: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .sc-footer__social:hover {
+      transform: translateY(-2px);
+      opacity: 0.85;
+    }
+
+    .sc-footer__social-sep {
+      width: 1px;
+      height: 22px;
+      background: rgba(255, 255, 255, 0.35);
+      margin-left: 6px;
+    }
+
+    @media (max-width: 1120px) {
+      .sc-footer__main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 36px;
+      }
+
+      .sc-footer__col:nth-child(2n) {
+        border-right: 0;
+        padding-right: 0;
+      }
+
+      .sc-footer__col:nth-child(2n + 1) {
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sc-footer__main {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+      }
+
+      .sc-footer__col {
+        padding: 0 0 26px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(154, 114, 68, 0.25);
+      }
+
+      .sc-footer__col:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .sc-footer__bottom-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .sc-footer__social-sep {
+        display: none;
+      }
+    }
+
+    /* =========================================================
+       Justified Paragraphs & Descriptions
+    ========================================================= */
+    main p:not(.sc-team-band-head__sub):not(.sc-team-values__sub):not(.sc-team-closing__signoff),
+    .sc-footer__about {
+      text-align: justify;
+      text-justify: inter-word;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="sc-header" id="scHeader">
+    <div class="sc-header__inner">
+      <a href="index.html" class="sc-brand">
+        <img src="assets/shawar-logo.png" alt="Shawar Chemicals Logo" class="sc-brand__logo">
+        <span class="sc-brand__divider" aria-hidden="true"></span>
+        <span class="sc-brand__text">
+          <span class="sc-brand__name">Shawar Chemicals</span>
+          <span class="sc-brand__tagline">Helping Hands with Helping Hearts.</span>
+        </span>
+      </a>
+
+      <nav class="sc-nav" aria-label="Primary navigation">
+        <a href="index.html" class="sc-nav__link">Home</a>
+        <a href="about-us.html" class="sc-nav__link">About</a>
+
+        <div class="sc-dropdown" id="scProductsDropdown">
+          <button type="button" class="sc-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            Products
+            <svg class="sc-dropdown__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <div class="sc-dropdown__menu" role="menu">
+            <a href="tile-adhesives.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Tile Adhesives</span>
+              <span class="sc-dropdown__desc">High-strength bonding for ceramic, vitrified &amp; stone</span>
+            </a>
+            <a href="waterproofing.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Waterproofing</span>
+              <span class="sc-dropdown__desc">Protective moisture &amp; seepage barrier systems</span>
+            </a>
+            <a href="epoxy.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Epoxy Solutions</span>
+              <span class="sc-dropdown__desc">Durable chemical-resistant grouts &amp; coatings</span>
+            </a>
+            <a href="grouting.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Tile Grouting</span>
+              <span class="sc-dropdown__desc">Polymer-modified grouts &amp; performance admixtures</span>
+            </a>
+            <a href="micro-concrete.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Micro Concrete</span>
+              <span class="sc-dropdown__desc">Non-shrink pourable structural repair systems</span>
+            </a>
+            <a href="ready-mix-plaster.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Ready Mix Plaster</span>
+              <span class="sc-dropdown__desc">Pre-mixed wall plaster for smooth, uniform finishes</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="our-team.html" class="sc-nav__link is-active">Our Team</a>
+        <a href="contact-us.html" class="sc-nav__link">Contact Us</a>
+        <a href="https://shawar.org/blog/" class="sc-nav__link">Blog</a>
+      </nav>
+
+      <div class="sc-actions">
+        <a href="contact-us.html" class="sc-cta">
+          Get a Quote
+          <svg class="sc-cta__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <button type="button" class="sc-menu-toggle" id="scMenuToggle" aria-expanded="false" aria-controls="scMobilePanel" aria-label="Toggle navigation menu">
+          <span class="sc-menu-toggle__bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="sc-mobile-panel" id="scMobilePanel">
+      <nav class="sc-mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="sc-mobile-nav__link">Home</a>
+        <a href="about-us.html" class="sc-mobile-nav__link">About</a>
+
+        <div class="sc-mobile-accordion" id="scMobileProducts">
+          <button type="button" class="sc-mobile-accordion__trigger" aria-expanded="false">
+            Products
+            <svg class="sc-dropdown__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="sc-mobile-accordion__list">
+            <a href="tile-adhesives.html" class="sc-mobile-accordion__link">Tile Adhesives</a>
+            <a href="waterproofing.html" class="sc-mobile-accordion__link">Waterproofing</a>
+            <a href="epoxy.html" class="sc-mobile-accordion__link">Epoxy Solutions</a>
+            <a href="grouting.html" class="sc-mobile-accordion__link">Tile Grouting</a>
+            <a href="micro-concrete.html" class="sc-mobile-accordion__link">Micro Concrete</a>
+            <a href="ready-mix-plaster.html" class="sc-mobile-accordion__link">Ready Mix Plaster</a>
+          </div>
+        </div>
+
+        <a href="our-team.html" class="sc-mobile-nav__link">Our Team</a>
+        <a href="contact-us.html" class="sc-mobile-nav__link">Contact Us</a>
+        <a href="https://shawar.org/blog/" class="sc-mobile-nav__link">Blog</a>
+      </nav>
+
+      <div class="sc-mobile-cta-wrap">
+        <a href="contact-us.html" class="sc-cta">
+          Get a Quote
+          <svg class="sc-cta__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="sc-team-hero" aria-label="Our Team — The People Behind Our Strength">
+      <div class="sc-team-hero__container">
+        <div class="sc-team-hero__left">
+          <div class="sc-team-hero__eyebrow">Our Team</div>
+          <h1 class="sc-team-hero__title">The People Behind Our Strength.</h1>
+          <p class="sc-team-hero__desc">
+            Meet the people bringing quality, innovation and expertise to every Shawar solution &mdash; aligning operational excellence, formulation discipline, and responsive support across India.
+          </p>
+          <div class="sc-team-hero__actions">
+            <a href="#team-members" class="sc-btn-gold">Meet Our Team <span aria-hidden="true">&rarr;</span></a>
+            <a href="contact-us.html" class="sc-btn-cream">Connect With Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sc-team-hero__media">
+        <img src="assets/ep-partner-facility.jpg" alt="Shawar Chemicals manufacturing and engineering facility" class="sc-team-hero__img">
+        <div class="sc-hero-seal">
+          <div>
+            <div class="sc-hero-seal__top">Established 2017</div>
+            <div class="sc-hero-seal__bot">Leadership &amp; Engineering Excellence</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Team Members Header Band -->
+    <section class="sc-team-band-head" id="team-members" aria-label="Our Team Members Heading">
+      <div class="sc-team-band-head__flank">
+        <span class="sc-team-band-head__line" aria-hidden="true"></span>
+        <h2 class="sc-team-band-head__title">Our Team Members</h2>
+        <span class="sc-team-band-head__line" aria-hidden="true"></span>
+      </div>
+      <p class="sc-team-band-head__sub">Different expertise. One shared commitment.</p>
+    </section>
+
+    <!-- 3. Alternating Diagonal-Split Team Member Cards (7 Live Team Members) -->
+    <section class="sc-team-list-wrap" aria-label="Team Members Directory">
+      <div class="sc-container">
+        <div class="sc-team-stack">
+
+          <!-- 1. Miss Garima Goyal (Photo Left) -->
+          <article class="sc-member-card sc-member-card--photo-left sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-2.jpg" alt="Miss Garima Goyal — Finance &amp; Marketing Head" class="sc-member-card__img">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">01</span><span>Leadership &amp; Finance</span></div>
+              <h3 class="sc-member-card__name">Miss Garima Goyal</h3>
+              <div class="sc-member-card__role">Finance &amp; Marketing Head</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                Behind every strong brand is a strong team. As Finance &amp; Marketing Head at Shawar Chemicals, I dedicate myself to aligning our financial strength and market presence with a people-first workplace culture. By empowering our workforce and creating room for innovation, we build an organization that is as solid, reliable, and enduring as the products we deliver.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. Mr. Vikas Goyal (Photo Right) -->
+          <article class="sc-member-card sc-member-card--photo-right sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-1.jpg" alt="Mr. Vikas Goyal — Relationship Manager" class="sc-member-card__img" loading="lazy">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">02</span><span>Client &amp; Partner Relations</span></div>
+              <h3 class="sc-member-card__name">Mr. Vikas Goyal</h3>
+              <div class="sc-member-card__role">Relationship Manager</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                As Relationship Manager at Shawar Chemicals, I believe that a strong company is built on empowered people. I oversee talent acquisition and workplace management with a clear objective: to create a high-performing, supportive ecosystem where innovation thrives. Together, we are building a workplace that reflects our brand&rsquo;s lasting strength and reliability.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Mr. Pawan Goyal (Photo Left) -->
+          <article class="sc-member-card sc-member-card--photo-left sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-3.jpg" alt="Mr. Pawan Goyal — Operational Manager" class="sc-member-card__img" loading="lazy">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">03</span><span>Operations &amp; Excellence</span></div>
+              <h3 class="sc-member-card__name">Mr. Pawan Goyal</h3>
+              <div class="sc-member-card__role">Operational Manager</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                Innovation and people lie at the heart of Shawar Chemicals. As Operational Manager, I lead workplace management and talent strategy with a clear commitment: to empower our team and create a high-performance culture. Every initiative is designed to reinforce our brand&rsquo;s standard of excellence&mdash;grounded in reliability, mutual support, and long-term sustainability.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Miss. Simran Sharma (Photo Right) -->
+          <article class="sc-member-card sc-member-card--photo-right sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-simran.avif" alt="Miss. Simran Sharma — Strategic HR Professional" class="sc-member-card__img" loading="lazy">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">04</span><span>People &amp; Culture</span></div>
+              <h3 class="sc-member-card__name">Miss. Simran Sharma</h3>
+              <div class="sc-member-card__role">Strategic HR Professional</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                Driving organizational strategy and talent capability at Shawar Chemicals. As Strategic HR Professional, I lead end-to-end HR initiatives&mdash;spanning talent acquisition, leadership development, and employee engagement&mdash;to cultivate an environment where high-performing teams thrive. Focused on building a resilient workforce culture that reflects our brand&rsquo;s reputation for strength and reliability.
+              </p>
+            </div>
+          </article>
+
+          <!-- 5. Dheeraj Kumar Sharma (Photo Left) -->
+          <article class="sc-member-card sc-member-card--photo-left sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-4.png" alt="Dheeraj Kumar Sharma — Digital Marketing Executive &amp; Graphic Designer" class="sc-member-card__img" loading="lazy">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">05</span><span>Brand &amp; Digital Media</span></div>
+              <h3 class="sc-member-card__name">Dheeraj Kumar Sharma</h3>
+              <div class="sc-member-card__role">Digital Marketing Executive &amp; Graphic Designer</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                Powerful brands are built on clear visual storytelling and strategic outreach. At Shawar Chemicals, my role as Digital Marketing Executive &amp; Graphic Designer centers on translating our product reliability into striking visual designs and high-performing digital campaigns. I focus on creating cohesive brand experiences that engage our audience, elevate our market presence, and reflect our commitment to long-term quality.
+              </p>
+            </div>
+          </article>
+
+          <!-- 6. Mr. Jagtar Singh (Photo Right) -->
+          <article class="sc-member-card sc-member-card--photo-right sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-5.png" alt="Mr. Jagtar Singh — Business Development Executive" class="sc-member-card__img" loading="lazy">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">06</span><span>Growth &amp; Partnerships</span></div>
+              <h3 class="sc-member-card__name">Mr. Jagtar Singh</h3>
+              <div class="sc-member-card__role">Business Development Executive</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                At Shawar Chemicals, people are at the core of our strategy. As a Business Development Executive, I am dedicated to driving sustainable growth by fostering strong partnerships, empowering team members, and nurturing an environment where innovation thrives. From expanding our market presence to enhancing workplace collaboration, my goal is to build value that reflects our brand&rsquo;s foundation&mdash;reliable, supportive, and built to last.
+              </p>
+            </div>
+          </article>
+
+          <!-- 7. Mr. Kapil Walia (Photo Left) -->
+          <article class="sc-member-card sc-member-card--photo-left sc-reveal">
+            <div class="sc-member-card__media">
+              <img src="assets/team-6.png" alt="Mr. Kapil Walia — Purchase Manager" class="sc-member-card__img" loading="lazy">
+            </div>
+            <div class="sc-member-card__body">
+              <div class="sc-member-card__meta"><span class="sc-member-card__idx">07</span><span>Procurement &amp; Supply Chain</span></div>
+              <h3 class="sc-member-card__name">Mr. Kapil Walia</h3>
+              <div class="sc-member-card__role">Purchase Manager</div>
+              <div class="sc-member-card__rule" aria-hidden="true"></div>
+              <p class="sc-member-card__bio">
+                Effective communication, strategic sourcing, and streamlined vendor management are the backbone of strong manufacturing operations. In my role as Purchase Manager at Shawar Chemicals, I focus on driving optimal procurement strategies, managing vendor relationships, and ensuring a seamless supply chain from raw material acquisition to inventory control. With 10 years of industry experience, I leverage market insights, cost-negotiation expertise, and rigorous quality assessments to secure the best materials, minimize operational overheads, and maintain uninterrupted production workflows to reinforce our commitment to professional excellence.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. Our Culture & Shared Commitment (4 Core Pillars) -->
+    <section class="sc-team-values" aria-label="Our Culture and Shared Commitment">
+      <div class="sc-container">
+        <div class="sc-team-band-head__flank">
+          <span class="sc-team-band-head__line" aria-hidden="true"></span>
+          <h2 class="sc-team-band-head__title">What Unites Our Team</h2>
+          <span class="sc-team-band-head__line" aria-hidden="true"></span>
+        </div>
+        <p class="sc-team-values__sub">
+          Every department works in alignment to uphold quality manufacturing, responsive service, and trusted relationships across India.
+        </p>
+
+        <div class="sc-values-grid">
+          <article class="sc-value-card sc-reveal">
+            <div class="sc-value-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="sc-value-card__title">Quality First</h3>
+            <p class="sc-value-card__desc">Strict material sourcing and formulation consistency from plant floor to final delivery.</p>
+          </article>
+
+          <article class="sc-value-card sc-reveal">
+            <div class="sc-value-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="sc-value-card__title">People-First Culture</h3>
+            <p class="sc-value-card__desc">Empowering talent, collaborative accountability, and continuous skill development across roles.</p>
+          </article>
+
+          <article class="sc-value-card sc-reveal">
+            <div class="sc-value-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3 class="sc-value-card__title">Operational Discipline</h3>
+            <p class="sc-value-card__desc">Streamlined procurement, inventory readiness, and dependable site dispatch timelines.</p>
+          </article>
+
+          <article class="sc-value-card sc-reveal">
+            <div class="sc-value-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 class="sc-value-card__title">Partner Support</h3>
+            <p class="sc-value-card__desc">Responsive relationship care and guidance for builders, dealers, contractors, and architects.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Let's Build Stronger, Together Closing Banner -->
+    <section class="sc-team-closing" aria-label="Let's Build Stronger Together">
+      <div class="sc-container">
+        <h2 class="sc-team-closing__title">Let&rsquo;s Build Stronger, Together.</h2>
+        <p class="sc-team-closing__desc">
+          Partner with our leadership, technical specialists, and commercial team for dependable construction chemical solutions and bulk project support across India.
+        </p>
+        <div class="sc-team-closing__actions">
+          <a href="contact-us.html" class="sc-btn-gold">Connect with Our Team <span aria-hidden="true">&rarr;</span></a>
+          <a href="tel:+917973743874" class="sc-btn-cream">Call Us: +91 7973743874</a>
+        </div>
+        <p class="sc-team-closing__signoff">Shawar Chemicals &mdash; Stronger People. Stronger Structures.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Footer -->
+  <footer class="sc-footer" id="scFooter">
+    <div class="sc-footer__surface">
+      <div class="sc-footer__main">
+
+        <div class="sc-footer__col">
+          <a href="index.html" class="sc-footer__brand-lockup">
+            <img src="https://shawar.org/wp-content/uploads/2026/08/shawar-logo.png" alt="Shawar Chemicals Logo" class="sc-footer__logo" loading="lazy">
+            <div>
+              <span class="sc-footer__brand-title">Shawar Chemicals</span>
+              <span class="sc-footer__brand-sub">Helping Hands with Helping Hearts.</span>
+            </div>
+          </a>
+
+          <p class="sc-footer__tagline">Build With Shawar</p>
+          <p class="sc-footer__about">At Shawar Chemicals, we provide high-quality construction chemical solutions.</p>
+          <div class="sc-footer__brand-rule" aria-hidden="true"></div>
+
+          <div class="sc-footer__hours-head">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" stroke="#7d4a1d" stroke-width="1.8"/>
+              <path d="M12 7V12.2L15.5 14.2" stroke="#7d4a1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Business Hours</span>
+          </div>
+          <p class="sc-footer__hours-text">
+            Mon &ndash; Sat : 8:00 AM &ndash; 5:30 PM<br>
+            Sunday : Closed
+          </p>
+        </div>
+
+        <div class="sc-footer__col">
+          <h3 class="sc-footer__heading">Office in Punjab</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <div class="sc-footer__info-list">
+            <div class="sc-footer__info-item">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21C12 21 19 14.8 19 9.5C19 5.6 15.9 2.5 12 2.5C8.1 2.5 5 5.6 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="12" cy="9.5" r="2.7" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </span>
+              <span>Zirakpur, Punjab &ndash; 140603,<br>India</span>
+            </div>
+
+            <div class="sc-footer__info-item">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M6.6 3.5H9.8L11.3 7.3L9.3 8.8C10.5 11.2 12.8 13.5 15.2 14.7L16.7 12.7L20.5 14.2V17.4C20.5 18.8 19.3 20 17.9 20C10.5 19.5 4.5 13.5 4 6.1C4 4.7 5.2 3.5 6.6 3.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <a href="tel:+917973743874" class="sc-footer__link">+91 7973743874</a><br>
+                <a href="tel:+917973743869" class="sc-footer__link">+91 7973743869</a>
+              </div>
+            </div>
+
+            <div class="sc-footer__info-item">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M3.5 6L12 13L20.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <a href="mailto:Shawarconchem@gmail.com" class="sc-footer__link">Shawarconchem@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sc-footer__col">
+          <h3 class="sc-footer__heading">Our Services</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <div class="sc-footer__services">
+            <a href="tile-adhesives.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 4L21 8.5L12 13L3 8.5L12 4Z" stroke="currentColor" stroke-width="1.7"/><path d="M3 12.5L12 17L21 12.5M3 16.5L12 21L21 16.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span>Tile Adhesives</span>
+            </a>
+
+            <a href="waterproofing.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3.5C12 3.5 6 10.5 6 14.5C6 17.8 8.7 20.5 12 20.5C15.3 20.5 18 17.8 18 14.5C18 10.5 12 3.5 12 3.5Z" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <span>Waterproofing</span>
+            </a>
+
+            <a href="epoxy.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 4L21 9.5L12 15L3 9.5L12 4Z" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 6.8L16.5 12.2M16.5 6.8L7.5 12.2" stroke="currentColor" stroke-width="1.4"/><path d="M3 14.5L12 20L21 14.5" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <span>Epoxy Flooring</span>
+            </a>
+
+            <a href="grouting.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="1.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 4V20M4 12H20" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <span>Epoxy Grout</span>
+            </a>
+
+            <a href="micro-concrete.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M4 20h16v-3H4v3zm2-5h12l-2-9H8l-2 9z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Micro Concrete</span>
+            </a>
+
+            <a href="ready-mix-plaster.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="1.5" stroke="currentColor" stroke-width="1.7"/><path d="M3 10h18M3 15h18" stroke="currentColor" stroke-width="1.4"/></svg>
+              </span>
+              <span>Ready Mix Plaster</span>
+            </a>
+
+            <a href="https://shawar.org/products-shawar-construction-solution/" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M5 17L15 7L17.5 9.5L7.5 19.5L4 20L5 17Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M16.5 8.5L20 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span>PU Sealant</span>
+            </a>
+
+            <a href="https://shawar.org/products-shawar-construction-solution/" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M5 15C5 10.6 8.1 7 12 7C15.9 7 19 10.6 19 15" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 15H20.5M12 7V11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span>Curing Compound</span>
+            </a>
+
+            <a href="epoxy.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M7.5 5H10.5M9 5V9.5L5.5 18.5H12.5L9 9.5M14.5 5H17.5M16 5V9.5L12.8 18.5H19.2L16 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Resin &amp; Hardener</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="sc-footer__col">
+          <h3 class="sc-footer__heading">Manufacturing Unit</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <div class="sc-footer__info-item">
+            <span class="sc-footer__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M3 20V10L8.5 13V10L14 13V5H19.5V20H3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M6.5 16H8.5M10.5 16H12.5M14.5 16H16.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span>Narwana, Haryana &ndash; 126116,<br>India</span>
+          </div>
+
+          <div class="sc-footer__col-rule" aria-hidden="true"></div>
+
+          <h3 class="sc-footer__heading">Privacy Policy</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <a href="https://shawar.org/privacy-policy/" class="sc-footer__service-link">
+            <span class="sc-footer__icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+                <path d="M6 4H13L17 8V19H6V4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M9 10H14M9 13.5H12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M16.5 14.5L19.5 15.8V18.2C19.5 19.7 18.2 21 16.5 21.5C14.8 21 13.5 19.7 13.5 18.2V15.8L16.5 14.5Z" fill="#faf6ef" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <span>Privacy Policy</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="sc-footer__bottom">
+      <div class="sc-footer__bottom-inner">
+        <p class="sc-footer__copy">&copy; 2026 Shawar Chemicals. All Rights Reserved.</p>
+
+        <div class="sc-footer__socials" aria-label="Social Media Links">
+          <a href="https://shawar.org/" class="sc-footer__social" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.17 2.1 15.94 2 14.64 2C11.93 2 10 3.66 10 6.7V9.5H7V13.5H10V22H14V13.5Z"/>
+            </svg>
+          </a>
+          <a href="https://shawar.org/" class="sc-footer__social" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6.5 8.5C5.4 8.5 4.5 7.6 4.5 6.5C4.5 5.4 5.4 4.5 6.5 4.5C7.6 4.5 8.5 5.4 8.5 6.5C8.5 7.6 7.6 8.5 6.5 8.5ZM4.8 19.5V10H8.2V19.5H4.8ZM10.3 10H13.5V11.3C14 10.4 15.2 9.7 16.7 9.7C19.6 9.7 20.5 11.5 20.5 14.1V19.5H17.1V14.7C17.1 13.4 16.7 12.6 15.5 12.6C14.3 12.6 13.7 13.4 13.7 14.7V19.5H10.3V10Z"/>
+            </svg>
+          </a>
+          <a href="https://shawar.org/" class="sc-footer__social" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21.6 7.2C21.4 6.3 20.7 5.6 19.8 5.4C18.2 5 12 5 12 5C12 5 5.8 5 4.2 5.4C3.3 5.6 2.6 6.3 2.4 7.2C2 8.8 2 12 2 12C2 12 2 15.2 2.4 16.8C2.6 17.7 3.3 18.4 4.2 18.6C5.8 19 12 19 12 19C12 19 18.2 19 19.8 18.6C20.7 18.4 21.4 17.7 21.6 16.8C22 15.2 22 12 22 12C22 12 22 8.8 21.6 7.2ZM10 15V9L15.2 12L10 15Z"/>
+            </svg>
+          </a>
+          <span class="sc-footer__social-sep" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const dropdown = document.getElementById('scProductsDropdown');
+      const dropdownBtn = dropdown.querySelector('.sc-dropdown__trigger');
+      const menuToggle = document.getElementById('scMenuToggle');
+      const mobilePanel = document.getElementById('scMobilePanel');
+      const mobileProducts = document.getElementById('scMobileProducts');
+      const mobileProductsBtn = mobileProducts.querySelector('.sc-mobile-accordion__trigger');
+
+      const setDropdown = (open) => {
+        dropdown.classList.toggle('is-open', open);
+        dropdownBtn.setAttribute('aria-expanded', String(open));
+      };
+
+      dropdownBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setDropdown(!dropdown.classList.contains('is-open'));
+      });
+
+      dropdown.addEventListener('mouseenter', () => {
+        if (window.matchMedia('(hover: hover)').matches) setDropdown(true);
+      });
+
+      dropdown.addEventListener('mouseleave', () => {
+        if (window.matchMedia('(hover: hover)').matches) setDropdown(false);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!dropdown.contains(e.target)) setDropdown(false);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          setDropdown(false);
+          if (mobilePanel.classList.contains('is-open')) {
+            mobilePanel.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        }
+      });
+
+      menuToggle.addEventListener('click', () => {
+        const isOpen = mobilePanel.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileProductsBtn.addEventListener('click', () => {
+        const isOpen = mobileProducts.classList.toggle('is-open');
+        mobileProductsBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      // Smooth scroll reveal
+      const reveals = document.querySelectorAll('.sc-reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+    })();
+  </script>
+
+</body>
+</html>

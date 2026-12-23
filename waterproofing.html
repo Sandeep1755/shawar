@@ -1,0 +1,2191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waterproofing Chemicals Manufacturer in India — Shawar Chemicals</title>
+  <meta name="description"
+    content="Shawar Chemicals is a trusted waterproofing chemicals manufacturer in India offering SWR Plus, Polysulphide Sealant, 2K Blocker, Cure (W90), PU Sealant (S-36), Water Repeller (WR-9), RPC-666 and S-20 PC Based Admixture.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --gold: #bb7c3c;
+      --gold-deep: #8f5722;
+      --ink: #1a1c20;
+      --ink-soft: #4c463e;
+      --bg-page: #fbf8f3;
+      --bg-card: #f6f1e9;
+      --border-soft: #e6ddd0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', Poppins, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* =========================================================
+       Shawar Chemicals — Header Styles
+    ========================================================= */
+    .sc-header {
+      --sc-bg: rgba(255, 255, 255, 0.96);
+      --sc-surface: #ffffff;
+      --sc-surface-soft: #faf7f2;
+      --sc-text: #1f2328;
+      --sc-text-muted: #646970;
+      --sc-accent: #bb7c3c;
+      --sc-accent-dark: #9a6228;
+      --sc-border: #ebe5dc;
+      --sc-shadow: 0 12px 32px rgba(24, 20, 16, 0.08);
+
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: var(--sc-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--sc-border);
+      font-family: 'Plus Jakarta Sans', Poppins, Arial, sans-serif;
+      transition: box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .sc-header.is-scrolled {
+      background: rgba(255, 255, 255, 0.99);
+      box-shadow: 0 6px 24px rgba(20, 16, 12, 0.07);
+    }
+
+    .sc-header *,
+    .sc-header *::before,
+    .sc-header *::after {
+      box-sizing: border-box;
+    }
+
+    .sc-header__inner {
+      max-width: 1440px;
+      min-height: 84px;
+      margin: 0 auto;
+      padding: 12px clamp(16px, 3vw, 44px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .sc-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--sc-text);
+      flex-shrink: 0;
+    }
+
+    .sc-brand__logo {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      display: block;
+      mix-blend-mode: multiply;
+      transition: transform 0.25s ease;
+    }
+
+    .sc-brand:hover .sc-brand__logo {
+      transform: scale(1.03);
+    }
+
+    .sc-brand__text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sc-brand__name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(24px, 2.1vw, 31px);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--sc-text);
+    }
+
+    .sc-brand__tagline {
+      margin-top: 4px;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--sc-text-muted);
+    }
+
+    .sc-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(18px, 2vw, 32px);
+    }
+
+    .sc-nav__link,
+    .sc-dropdown__trigger {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 2px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--sc-text);
+      text-decoration: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .sc-nav__link::after,
+    .sc-dropdown__trigger::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      background: var(--sc-accent);
+      border-radius: 2px;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.22s ease;
+    }
+
+    .sc-nav__link:hover,
+    .sc-nav__link.is-active,
+    .sc-dropdown__trigger:hover,
+    .sc-dropdown__trigger.is-active,
+    .sc-dropdown.is-open .sc-dropdown__trigger {
+      color: var(--sc-accent-dark);
+    }
+
+    .sc-nav__link:hover::after,
+    .sc-nav__link.is-active::after,
+    .sc-dropdown__trigger:hover::after,
+    .sc-dropdown__trigger.is-active::after,
+    .sc-dropdown.is-open .sc-dropdown__trigger::after {
+      transform: scaleX(1);
+    }
+
+    .sc-dropdown {
+      position: relative;
+    }
+
+    .sc-dropdown__chevron {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.22s ease;
+    }
+
+    .sc-dropdown.is-open .sc-dropdown__chevron {
+      transform: rotate(180deg);
+    }
+
+    .sc-dropdown__menu {
+      position: absolute;
+      top: calc(100% + 14px);
+      left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      width: 280px;
+      padding: 10px;
+      background: var(--sc-surface);
+      border: 1px solid var(--sc-border);
+      border-radius: 12px;
+      box-shadow: var(--sc-shadow);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      z-index: 1050;
+    }
+
+    .sc-dropdown__menu::before {
+      content: "";
+      position: absolute;
+      top: -16px;
+      left: 0;
+      right: 0;
+      height: 16px;
+    }
+
+    .sc-dropdown.is-open .sc-dropdown__menu {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .sc-dropdown__item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .sc-dropdown__item:hover {
+      background: var(--sc-surface-soft);
+      transform: translateX(2px);
+    }
+
+    .sc-dropdown__title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--sc-text);
+    }
+
+    .sc-dropdown__item:hover .sc-dropdown__title {
+      color: var(--sc-accent-dark);
+    }
+
+    .sc-dropdown__desc {
+      font-size: 11.5px;
+      color: var(--sc-text-muted);
+    }
+
+    .sc-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .sc-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      background: linear-gradient(135deg, #c68746 0%, #a96c2d 100%);
+      color: #ffffff;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(187, 124, 60, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .sc-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 22px rgba(187, 124, 60, 0.4);
+      filter: brightness(1.05);
+    }
+
+    .sc-cta__arrow {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.2s ease;
+    }
+
+    .sc-cta:hover .sc-cta__arrow {
+      transform: translateX(3px);
+    }
+
+    .sc-menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--sc-border);
+      background: var(--sc-surface);
+      color: var(--sc-text);
+      cursor: pointer;
+    }
+
+    .sc-menu-toggle__bars {
+      width: 18px;
+      height: 14px;
+      position: relative;
+    }
+
+    .sc-menu-toggle__bars span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: currentColor;
+      border-radius: 2px;
+      transition: transform 0.22s ease, opacity 0.2s ease, top 0.22s ease;
+    }
+
+    .sc-menu-toggle__bars span:nth-child(1) {
+      top: 0;
+    }
+
+    .sc-menu-toggle__bars span:nth-child(2) {
+      top: 6px;
+    }
+
+    .sc-menu-toggle__bars span:nth-child(3) {
+      top: 12px;
+    }
+
+    .sc-menu-toggle[aria-expanded="true"] .sc-menu-toggle__bars span:nth-child(1) {
+      top: 6px;
+      transform: rotate(45deg);
+    }
+
+    .sc-menu-toggle[aria-expanded="true"] .sc-menu-toggle__bars span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .sc-menu-toggle[aria-expanded="true"] .sc-menu-toggle__bars span:nth-child(3) {
+      top: 6px;
+      transform: rotate(-45deg);
+    }
+
+    .sc-mobile-panel {
+      display: none;
+      border-top: 1px solid var(--sc-border);
+      background: var(--sc-surface);
+      padding: 14px clamp(16px, 4vw, 32px) 22px;
+    }
+
+    .sc-mobile-panel.is-open {
+      display: block;
+    }
+
+    .sc-mobile-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sc-mobile-nav__link,
+    .sc-mobile-accordion__trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 12px 10px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--sc-text);
+      text-decoration: none;
+      background: none;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .sc-mobile-nav__link:hover,
+    .sc-mobile-accordion__trigger:hover,
+    .sc-mobile-nav__link.is-active {
+      background: var(--sc-surface-soft);
+      color: var(--sc-accent-dark);
+    }
+
+    .sc-mobile-accordion__list {
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      padding: 4px 0 8px 14px;
+      margin-left: 10px;
+      border-left: 2px solid var(--sc-border);
+    }
+
+    .sc-mobile-accordion.is-open .sc-mobile-accordion__list {
+      display: flex;
+    }
+
+    .sc-mobile-accordion.is-open .sc-dropdown__chevron {
+      transform: rotate(180deg);
+    }
+
+    .sc-mobile-accordion__link {
+      padding: 9px 10px;
+      font-size: 14px;
+      color: var(--sc-text-muted);
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .sc-mobile-cta-wrap {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--sc-border);
+    }
+
+    .sc-mobile-cta-wrap .sc-cta {
+      width: 100%;
+      justify-content: center;
+      padding: 13px 20px;
+    }
+
+    @media (max-width: 1024px) {
+      .sc-nav {
+        display: none;
+      }
+
+      .sc-menu-toggle {
+        display: inline-flex;
+      }
+
+      .sc-header__inner {
+        min-height: 74px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .sc-actions .sc-cta {
+        display: none;
+      }
+
+      .sc-brand__logo {
+        width: 44px;
+        height: 48px;
+      }
+
+      .sc-brand__tagline {
+        font-size: 10.5px;
+      }
+    }
+
+    /* =========================================================
+       Shared Section Headings (Flanked Copper Rules)
+    ========================================================= */
+    .sc-container {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 0 clamp(16px, 3vw, 44px);
+      box-sizing: border-box;
+    }
+
+    .sc-flank-head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(14px, 2.5vw, 28px);
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .sc-flank-head__line {
+      flex: 1 1 60px;
+      max-width: 240px;
+      height: 1px;
+      background: rgba(187, 124, 60, 0.72);
+    }
+
+    .sc-flank-head__title {
+      margin: 0;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(26px, 2.8vw, 38px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #181a1f;
+    }
+
+    .sc-flank-sub {
+      margin: 0 auto clamp(26px, 3vw, 36px);
+      max-width: 760px;
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #4f4840;
+    }
+
+    @media (max-width: 600px) {
+      .sc-flank-head__line {
+        display: none;
+      }
+    }
+
+    /* =========================================================
+       1. First Section — Waterproofing Chemicals Hero Banner + Intro
+    ========================================================= */
+    .sc-wp-banner {
+      width: 100%;
+      background: #f5efe6;
+      border-bottom: 1px solid #e6ddd0;
+      overflow: hidden;
+    }
+
+    .sc-wp-banner__img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 540px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .sc-wp-intro {
+      width: 100%;
+      background: #faf6ef;
+      border-bottom: 1px solid #e8dfd2;
+      padding: clamp(28px, 3.6vw, 44px) 0;
+    }
+
+    .sc-wp-intro__grid {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px 40px;
+    }
+
+    .sc-wp-intro__left {
+      flex: 1 1 560px;
+    }
+
+    .sc-wp-intro__title {
+      margin: 0 0 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(26px, 2.7vw, 38px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #181a1f;
+    }
+
+    .sc-wp-intro__sub {
+      margin: 0 0 14px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(17px, 1.5vw, 21px);
+      font-style: italic;
+      font-weight: 500;
+      color: #8f5722;
+    }
+
+    .sc-wp-intro__copy-box {
+      border-left: 2px solid #bb7c3c;
+      padding-left: 16px;
+    }
+
+    .sc-wp-intro__copy {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: #3a342e;
+    }
+
+    .sc-wp-intro__copy:last-child {
+      margin-bottom: 0;
+    }
+
+    .sc-wp-intro__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .sc-btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #c68746 0%, #9f6327 100%);
+      color: #ffffff;
+      border: 1px solid #9f6327;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 5px 16px rgba(159, 99, 39, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .sc-btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(159, 99, 39, 0.35);
+    }
+
+    .sc-btn-cream {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      background: rgba(255, 255, 255, 0.85);
+      color: #2b2218;
+      border: 1px solid rgba(187, 124, 60, 0.65);
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .sc-btn-cream:hover {
+      background: #bb7c3c;
+      color: #ffffff;
+    }
+
+    /* =========================================================
+       2. Explore Our Waterproofing & Protection Range (4x2 Grid)
+    ========================================================= */
+    .sc-wp-range {
+      width: 100%;
+      background: #ffffff;
+      padding: clamp(46px, 5vw, 68px) 0;
+    }
+
+    .sc-wp-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .sc-wp-card {
+      display: flex;
+      flex-direction: column;
+      padding: 18px 20px 20px;
+      background: linear-gradient(180deg, #fdfbf7 0%, #f5efe6 100%);
+      border: 1px solid #eae0d2;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 5px 16px rgba(28, 22, 14, 0.04);
+      box-sizing: border-box;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+    }
+
+    .sc-wp-card:hover {
+      transform: translateY(-4px);
+      border-color: #bb7c3c;
+      box-shadow: 0 14px 28px rgba(32, 24, 16, 0.1);
+    }
+
+    .sc-wp-card__media {
+      width: 100%;
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      background: transparent;
+    }
+
+    .sc-wp-card__img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 12px rgba(24, 18, 10, 0.14));
+      transition: transform 0.3s ease;
+    }
+
+    .sc-wp-card:hover .sc-wp-card__img {
+      transform: scale(1.04);
+    }
+
+    .sc-wp-card__title {
+      margin: 0 0 4px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.22;
+      color: #181a1f;
+    }
+
+    .sc-wp-card__desc {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #4f4840;
+    }
+
+    .sc-wp-card__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: auto;
+      font-size: 14px;
+      font-weight: 700;
+      color: #8f5722;
+      transition: color 0.2s ease, gap 0.2s ease;
+    }
+
+    .sc-wp-card:hover .sc-wp-card__link {
+      color: #bb7c3c;
+      gap: 10px;
+    }
+
+    @media (max-width: 1100px) {
+      .sc-wp-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .sc-wp-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================================================
+       Why Choose Shawar? (Fixed Parallax Background)
+    ========================================================= */
+    .sc-wp-why {
+      width: 100%;
+      background-color: #171411;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(187, 124, 60, 0.22) 0%, rgba(24, 20, 16, 0) 60%),
+        linear-gradient(170deg, rgba(20, 16, 12, 0.8) 0%, rgba(28, 21, 15, 0.72) 52%, rgba(16, 13, 10, 0.86) 100%),
+        url('assets/construction-bg.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #f8f4ed;
+      padding: clamp(54px, 5.5vw, 78px) 0;
+    }
+
+    @media (max-width: 1024px) {
+      .sc-wp-why {
+        background-attachment: scroll;
+      }
+    }
+
+    .sc-wp-why .sc-flank-head__title {
+      color: #ffffff;
+    }
+
+    .sc-wp-why .sc-flank-head__line {
+      background: rgba(226, 180, 124, 0.65);
+    }
+
+    .sc-why-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      background: rgba(22, 18, 14, 0.58);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(226, 180, 124, 0.3);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .sc-why-col {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 24px 18px;
+      border-right: 1px solid rgba(226, 180, 124, 0.2);
+      box-sizing: border-box;
+      transition: background-color 0.22s ease;
+    }
+
+    .sc-why-col:hover {
+      background: rgba(187, 124, 60, 0.12);
+    }
+
+    .sc-why-col:last-child {
+      border-right: 0;
+    }
+
+    .sc-why-col__icon {
+      color: #e2b47c;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .sc-why-col__title {
+      margin: 0 0 5px;
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #ffffff;
+    }
+
+    .sc-why-col__desc {
+      margin: 0;
+      font-size: 12.8px;
+      line-height: 1.55;
+      color: rgba(246, 239, 228, 0.84);
+    }
+
+    @media (max-width: 1120px) {
+      .sc-why-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .sc-why-col {
+        border-bottom: 1px solid rgba(226, 180, 124, 0.2);
+      }
+
+      .sc-why-col:nth-child(2n) {
+        border-right: 0;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .sc-why-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .sc-why-col {
+        border-right: 0;
+      }
+    }
+
+    /* =========================================================
+       Frequently Asked Questions (Full-Width Icon List)
+    ========================================================= */
+    .sc-wp-faq {
+      width: 100%;
+      background: #fbf8f3;
+      border-top: 1px solid #ede4d6;
+      padding: clamp(44px, 5vw, 68px) 0;
+    }
+
+    .sc-faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sc-faq-item {
+      background: #faf7f1;
+      border: 1px solid #e6ddd0;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .sc-faq-item.is-open {
+      border-color: #bb7c3c;
+      background: #ffffff;
+    }
+
+    .sc-faq-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      background: none;
+      border: 0;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #181a1f;
+    }
+
+    .sc-faq-btn__left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .sc-faq-btn__icon {
+      color: #9e6b35;
+      display: inline-flex;
+      flex-shrink: 0;
+    }
+
+    .sc-faq-btn__chev {
+      width: 18px;
+      height: 18px;
+      color: #7d5c3b;
+      flex-shrink: 0;
+      transition: transform 0.22s ease;
+    }
+
+    .sc-faq-item.is-open .sc-faq-btn__chev {
+      transform: rotate(180deg);
+      color: #bb7c3c;
+    }
+
+    .sc-faq-panel {
+      display: none;
+      padding: 0 20px 18px 52px;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: #4f4840;
+    }
+
+    .sc-faq-item.is-open .sc-faq-panel {
+      display: block;
+    }
+
+    /* =========================================================
+       8. Bottom Confidence Strip (Fixed Parallax Background)
+    ========================================================= */
+    .sc-wp-closing {
+      width: 100%;
+      background-color: #181410;
+      background-image:
+        radial-gradient(ellipse at 50% 50%, rgba(187, 124, 60, 0.22) 0%, rgba(20, 16, 12, 0) 64%),
+        linear-gradient(135deg, rgba(20, 16, 12, 0.82) 0%, rgba(30, 22, 16, 0.76) 100%),
+        url('assets/enquiry-building-bg.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #ffffff;
+      border-top: 1px solid rgba(226, 180, 124, 0.32);
+      padding: clamp(54px, 6vw, 80px) 0;
+      text-align: center;
+    }
+
+    @media (max-width: 1024px) {
+      .sc-wp-closing {
+        background-attachment: scroll;
+      }
+    }
+
+    .sc-wp-closing__title {
+      margin: 0 0 10px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(26px, 2.9vw, 38px);
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .sc-wp-closing__desc {
+      margin: 0 auto 24px;
+      max-width: 640px;
+      font-size: 15.5px;
+      line-height: 1.68;
+      color: rgba(246, 239, 228, 0.88);
+    }
+
+    .sc-wp-closing__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .sc-wp-closing .sc-btn-cream {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8e2c4;
+      border-color: #e2b47c;
+    }
+
+    .sc-wp-closing .sc-btn-cream:hover {
+      background: #bb7c3c;
+      border-color: #bb7c3c;
+      color: #ffffff;
+    }
+
+    .sc-wp-closing__signoff {
+      margin: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      font-style: italic;
+      font-weight: 600;
+      color: #e6ba83;
+    }
+
+    /* =========================================================
+       Shawar Chemicals — Luxury Footer Section
+    ========================================================= */
+    .sc-footer {
+      position: relative;
+      width: 100%;
+      background: #fdf9f4;
+      color: #2b2118;
+      font-family: 'Plus Jakarta Sans', Poppins, Arial, sans-serif;
+      overflow: hidden;
+      border-top: 1px solid rgba(154, 114, 68, 0.25);
+    }
+
+    .sc-footer__surface {
+      width: 100%;
+      background-color: #fdf9f4;
+      background-image: url('assets/footer-bg.jpg');
+      background-size: cover;
+      background-position: center bottom;
+      background-repeat: no-repeat;
+    }
+
+    .sc-footer__main {
+      position: relative;
+      z-index: 1;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: clamp(44px, 5vw, 66px) clamp(16px, 3vw, 44px) clamp(40px, 4.5vw, 56px);
+      display: grid;
+      grid-template-columns: 1.08fr 1fr 1fr 1fr;
+      gap: 0;
+      box-sizing: border-box;
+    }
+
+    .sc-footer__col {
+      padding: 4px clamp(18px, 2.4vw, 34px);
+      border-right: 1px solid rgba(154, 114, 68, 0.35);
+      box-sizing: border-box;
+    }
+
+    .sc-footer__col:first-child {
+      padding-left: 0;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .sc-footer__col:last-child {
+      padding-right: 0;
+      border-right: 0;
+    }
+
+    .sc-footer__brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 auto 14px;
+      text-decoration: none;
+      text-align: left;
+    }
+
+    .sc-footer__logo {
+      width: 62px;
+      height: 62px;
+      object-fit: contain;
+      display: block;
+      mix-blend-mode: multiply;
+      flex-shrink: 0;
+    }
+
+    .sc-footer__brand-title {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: #28221c;
+    }
+
+    .sc-footer__brand-sub {
+      display: block;
+      margin-top: 3px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #6b6359;
+    }
+
+    .sc-footer__tagline {
+      margin: 0 0 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-style: italic;
+      font-weight: 600;
+      color: #6e3f16;
+    }
+
+    .sc-footer__about {
+      margin: 0 auto 16px;
+      max-width: 280px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #3d3328;
+    }
+
+    .sc-footer__brand-rule {
+      width: 210px;
+      height: 1px;
+      background: rgba(154, 114, 68, 0.48);
+      margin: 0 auto 18px;
+    }
+
+    .sc-footer__hours-head {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: #6e3f16;
+    }
+
+    .sc-footer__hours-text {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #2b2118;
+    }
+
+    .sc-footer__heading {
+      margin: 0 0 12px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(20px, 1.7vw, 24px);
+      font-weight: 700;
+      color: #6e3f16;
+      line-height: 1.2;
+    }
+
+    .sc-footer__underline {
+      width: 56px;
+      height: 1.5px;
+      background: #9e6b35;
+      margin-bottom: 22px;
+    }
+
+    .sc-footer__info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .sc-footer__info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #2b2118;
+    }
+
+    .sc-footer__icon {
+      color: #7d4a1d;
+      display: inline-flex;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .sc-footer__link {
+      color: #2b2118;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .sc-footer__link:hover {
+      color: #8f5722;
+    }
+
+    .sc-footer__services {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .sc-footer__service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #2b2118;
+      text-decoration: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sc-footer__service-link:hover {
+      color: #8f5722;
+      transform: translateX(3px);
+    }
+
+    .sc-footer__col-rule {
+      width: 100%;
+      height: 1px;
+      background: rgba(154, 114, 68, 0.4);
+      margin: 26px 0 22px;
+    }
+
+    .sc-footer__bottom {
+      position: relative;
+      z-index: 2;
+      background: #70471d;
+      border-top: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+    }
+
+    .sc-footer__bottom-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 15px clamp(16px, 3vw, 44px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      box-sizing: border-box;
+    }
+
+    .sc-footer__copy {
+      margin: 0;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 15px;
+      color: #ffffff;
+    }
+
+    .sc-footer__socials {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sc-footer__social-sep {
+      width: 1px;
+      height: 24px;
+      background: rgba(255, 255, 255, 0.45);
+      margin-right: 6px;
+    }
+
+    .sc-footer__social-link {
+      width: 30px;
+      height: 30px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background: #ffffff;
+      color: #70471d;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sc-footer__social-link:first-of-type {
+      background: transparent;
+      color: #ffffff;
+      border: 1.8px solid #ffffff;
+    }
+
+    .sc-footer__social-link:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.1);
+    }
+
+    @media (max-width: 1060px) {
+      .sc-footer__main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 36px;
+      }
+
+      .sc-footer__col:nth-child(2n) {
+        border-right: 0;
+      }
+
+      .sc-footer__col:nth-child(odd) {
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .sc-footer__main {
+        grid-template-columns: 1fr;
+        row-gap: 32px;
+      }
+
+      .sc-footer__col {
+        padding: 0 0 26px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(154, 114, 68, 0.25);
+      }
+
+      .sc-footer__col:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .sc-footer__bottom-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .sc-footer__social-sep {
+        display: none;
+      }
+    }
+
+    /* =========================================================
+       Justified Paragraphs & Descriptions
+    ========================================================= */
+    main p:not(.sc-wp-intro__sub):not(.sc-wp-card__desc):not(.sc-wp-closing__signoff),
+    .sc-faq-panel,
+    .sc-footer__about {
+      text-align: justify;
+      text-justify: inter-word;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="sc-header" id="scHeader">
+    <div class="sc-header__inner">
+      <a href="index.html" class="sc-brand">
+        <img src="assets/shawar-logo.png" alt="Shawar Chemicals Logo" class="sc-brand__logo">
+        <div class="sc-brand__text">
+          <span class="sc-brand__name">Shawar Chemicals</span>
+          <span class="sc-brand__tagline">Helping Hands with Helping Hearts.</span>
+        </div>
+      </a>
+
+      <nav class="sc-nav" aria-label="Primary navigation">
+        <a href="index.html" class="sc-nav__link">Home</a>
+        <a href="about-us.html" class="sc-nav__link">About</a>
+
+        <div class="sc-dropdown" data-sc-dropdown>
+          <button type="button" class="sc-dropdown__trigger is-active" aria-expanded="false" aria-haspopup="true">
+            Products
+            <svg class="sc-dropdown__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="sc-dropdown__menu" role="menu">
+            <a href="tile-adhesives.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Tile Adhesives</span>
+              <span class="sc-dropdown__desc">High-strength bonding for ceramic, vitrified &amp; stone</span>
+            </a>
+            <a href="waterproofing.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Waterproofing</span>
+              <span class="sc-dropdown__desc">Protective moisture &amp; seepage barrier systems</span>
+            </a>
+            <a href="epoxy.html" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">Epoxy Solutions</span>
+              <span class="sc-dropdown__desc">Durable chemical-resistant grouts &amp; coatings</span>
+            </a>
+            <a href="https://shawar.org/pu-sealant/" class="sc-dropdown__item" role="menuitem">
+              <span class="sc-dropdown__title">PU Sealants</span>
+              <span class="sc-dropdown__desc">Flexible polyurethane joint &amp; expansion sealing</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="our-team.html" class="sc-nav__link">Our Team</a>
+        <a href="contact-us.html" class="sc-nav__link">Contact Us</a>
+        <a href="https://shawar.org/blog/" class="sc-nav__link">Blog</a>
+      </nav>
+
+      <div class="sc-actions">
+        <a href="contact-us.html" class="sc-cta">
+          Get a Quote
+          <svg class="sc-cta__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button type="button" class="sc-menu-toggle" id="scMenuToggle" aria-expanded="false"
+          aria-controls="scMobilePanel" aria-label="Toggle navigation menu">
+          <span class="sc-menu-toggle__bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="sc-mobile-panel" id="scMobilePanel">
+      <nav class="sc-mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="sc-mobile-nav__link">Home</a>
+        <a href="about-us.html" class="sc-mobile-nav__link">About</a>
+
+        <div class="sc-mobile-accordion is-open" id="scMobileProducts">
+          <button type="button" class="sc-mobile-accordion__trigger" aria-expanded="true">
+            Products
+            <svg class="sc-dropdown__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="sc-mobile-accordion__list">
+            <a href="tile-adhesives.html" class="sc-mobile-accordion__link">Tile Adhesives</a>
+            <a href="waterproofing.html" class="sc-mobile-accordion__link">Waterproofing</a>
+            <a href="epoxy.html" class="sc-mobile-accordion__link">Epoxy Solutions</a>
+            <a href="https://shawar.org/pu-sealant/" class="sc-mobile-accordion__link">PU Sealants</a>
+          </div>
+        </div>
+
+        <a href="our-team.html" class="sc-mobile-nav__link">Our Team</a>
+        <a href="contact-us.html" class="sc-mobile-nav__link">Contact Us</a>
+        <a href="https://shawar.org/blog/" class="sc-mobile-nav__link">Blog</a>
+      </nav>
+
+      <div class="sc-mobile-cta-wrap">
+        <a href="contact-us.html" class="sc-cta">
+          Get a Quote
+          <svg class="sc-cta__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. First Section — Waterproofing Chemicals Hero Banner -->
+    <section class="sc-wp-banner" aria-label="Waterproofing Chemicals Banner">
+      <img src="assets/waterproofing-hero-banner.jpg"
+        alt="Waterproofing Chemicals — Reliable protection. Built to last." class="sc-wp-banner__img">
+    </section>
+
+    <!-- Intro Strip -->
+    <section class="sc-wp-intro" aria-label="Waterproofing Chemicals Manufacturer in India">
+      <div class="sc-container">
+        <div class="sc-wp-intro__grid">
+          <div class="sc-wp-intro__left">
+            <h1 class="sc-wp-intro__title">Waterproofing Chemicals Manufacturer in India</h1>
+            <p class="sc-wp-intro__sub">Protect Structures. Prevent Seepage. Build with Confidence.</p>
+            <div class="sc-wp-intro__copy-box">
+              <p class="sc-wp-intro__copy">
+                Shawar Chemicals is a trusted waterproofing chemicals manufacturer in India, offering professional
+                waterproofing solutions, concrete admixtures, joint sealants and protective coatings for residential,
+                commercial and industrial construction projects.
+              </p>
+              <p class="sc-wp-intro__copy">
+                Our products are developed to help protect buildings against water penetration, dampness and
+                moisture-related damage while supporting structural durability and reliable construction performance.
+              </p>
+            </div>
+          </div>
+
+          <div class="sc-wp-intro__actions">
+            <a href="#explore-products" class="sc-btn-gold">Explore Products <span aria-hidden="true">&rarr;</span></a>
+            <a href="contact-us.html" class="sc-btn-cream">Get a Free Quote <span
+                aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Explore Our Waterproofing & Protection Range (4x2 Grid) -->
+    <section class="sc-wp-range" id="explore-products" aria-label="Explore Our Waterproofing & Protection Range">
+      <div class="sc-container">
+        <div class="sc-flank-head" style="margin-bottom:clamp(26px, 3vw, 36px);">
+          <span class="sc-flank-head__line" aria-hidden="true"></span>
+          <h2 class="sc-flank-head__title">Explore Our Waterproofing &amp; Protection Range</h2>
+          <span class="sc-flank-head__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="sc-wp-grid">
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-swr-plus.png" alt="Shawar SWR Plus Concrete Admixture" class="sc-wp-card__img"
+                loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">SWR Plus</h3>
+            <p class="sc-wp-card__desc">Concrete admixture.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-polysulphide.png" alt="Shawar Polysulphide Sealant" class="sc-wp-card__img"
+                loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">Polysulphide Sealant</h3>
+            <p class="sc-wp-card__desc">Flexible joint sealant.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-2k-blocker.png" alt="Shawar 2K Blocker Protective Waterproofing Coating"
+                class="sc-wp-card__img" loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">2K Blocker</h3>
+            <p class="sc-wp-card__desc">Protective waterproofing coating.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-cure-w90.png" alt="Shawar Cure W90 Concrete Curing Compound" class="sc-wp-card__img"
+                loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">Cure (W90)</h3>
+            <p class="sc-wp-card__desc">Concrete curing compound.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-pu-sealant-s36.png" alt="Shawar PU Sealant S-36 Polyurethane Sealant"
+                class="sc-wp-card__img" loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">PU Sealant (S-36)</h3>
+            <p class="sc-wp-card__desc">Polyurethane sealant.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-water-repeller-wr9.png" alt="Shawar Water Repeller WR-9" class="sc-wp-card__img"
+                loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">Water Repeller (WR-9)</h3>
+            <p class="sc-wp-card__desc">Water-repellent admixture.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-rpc-666.png" alt="Shawar RPC-666 Waterproofing Solution" class="sc-wp-card__img"
+                loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">RPC-666</h3>
+            <p class="sc-wp-card__desc">Waterproofing solution.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a href="contact-us.html" class="sc-wp-card">
+            <div class="sc-wp-card__media">
+              <img src="assets/wp-s20-admixture.png" alt="Shawar S-20 PC Based Admixture" class="sc-wp-card__img"
+                loading="lazy">
+            </div>
+            <h3 class="sc-wp-card__title">S-20 PC Based Admixture</h3>
+            <p class="sc-wp-card__desc">PC-based admixture.</p>
+            <span class="sc-wp-card__link">Enquire Now <span aria-hidden="true">&rarr;</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Shawar Waterproofing Chemicals? (Horizontal Dividers) -->
+    <section class="sc-wp-why" aria-label="Why Choose Shawar Waterproofing Chemicals">
+      <div class="sc-container">
+        <div class="sc-flank-head" style="margin-bottom:26px;">
+          <span class="sc-flank-head__line" aria-hidden="true"></span>
+          <h2 class="sc-flank-head__title">Why Choose Shawar Waterproofing Chemicals?</h2>
+          <span class="sc-flank-head__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="sc-why-strip">
+          <div class="sc-why-col">
+            <span class="sc-why-col__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="sc-why-col__title">Dependable Moisture Protection</h3>
+              <p class="sc-why-col__desc">Solutions designed to reduce water penetration and moisture-related
+                deterioration.</p>
+            </div>
+          </div>
+
+          <div class="sc-why-col">
+            <span class="sc-why-col__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 20V10L8.5 13V10L14 13V5H19.5V20H3Z" />
+                <path d="M6.5 16H8.5M10.5 16H12.5M14.5 16H16.5" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="sc-why-col__title">Quality-Focused Manufacturing</h3>
+              <p class="sc-why-col__desc">Products developed with attention to consistency and application performance.
+              </p>
+            </div>
+          </div>
+
+          <div class="sc-why-col">
+            <span class="sc-why-col__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3 2 8l10 5 10-5-10-5Z" />
+                <path d="m2 13 10 5 10-5M2 18l10 5 10-5" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="sc-why-col__title">Comprehensive Product Range</h3>
+              <p class="sc-why-col__desc">Waterproofing coatings, sealants, admixtures and curing compounds.</p>
+            </div>
+          </div>
+
+          <div class="sc-why-col">
+            <span class="sc-why-col__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 4a6 6 0 0 0-6 6v3h12v-3a6 6 0 0 0-6-6Z" />
+                <path d="M4 13h16M8 13v2a4 4 0 0 0 8 0v-2" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="sc-why-col__title">Professional Technical Guidance</h3>
+              <p class="sc-why-col__desc">Assistance with product selection based on your project requirements.</p>
+            </div>
+          </div>
+
+          <div class="sc-why-col">
+            <span class="sc-why-col__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 11c1.66 0 3-1.34 3-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3Z" />
+                <path d="M8 11c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3Z" />
+                <path d="M2 20v-1a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1M14 15h4a4 4 0 0 1 4 4v1" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="sc-why-col__title">Residential, Commercial &amp; Industrial</h3>
+              <p class="sc-why-col__desc">Construction chemical solutions for diverse project needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions (Full-Width Icon List) -->
+    <section class="sc-wp-faq" id="faq" aria-label="Frequently Asked Questions">
+      <div class="sc-container">
+        <div class="sc-flank-head" style="margin-bottom:24px;">
+          <span class="sc-flank-head__line" aria-hidden="true"></span>
+          <h2 class="sc-flank-head__title">Frequently Asked Questions</h2>
+          <span class="sc-flank-head__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="sc-faq-list" data-sc-faq>
+          <div class="sc-faq-item is-open">
+            <button type="button" class="sc-faq-btn" aria-expanded="true">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path
+                      d="M12 3.5C12 3.5 6 10.5 6 14.5C6 17.8 8.7 20.5 12 20.5C15.3 20.5 18 17.8 18 14.5C18 10.5 12 3.5 12 3.5Z" />
+                  </svg>
+                </span>
+                <span>Which waterproofing chemical is best for roofs and terraces?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              The correct waterproofing chemical depends on roof conditions, existing cracks, water exposure and
+              drainage. Suitable protective coating systems should be selected according to their technical
+              specifications.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 4L21 8.5L12 13L3 8.5L12 4Z" />
+                    <path d="M3 12.5L12 17L21 12.5M3 16.5L12 21L21 16.5" />
+                  </svg>
+                </span>
+                <span>Which chemical is used for bathroom waterproofing?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Compatible two-component waterproofing coatings are commonly used to protect bathroom floors and walls
+              before tile installation. Product compatibility and surface preparation are essential.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 4L21 8.5L12 13L3 8.5L12 4Z" />
+                    <path d="M3 12.5L12 17L21 12.5M3 16.5L12 21L21 16.5" />
+                  </svg>
+                </span>
+                <span>What is the difference between waterproofing coatings and sealants?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Waterproofing coatings protect suitable surfaces against water penetration, while sealants are used to
+              close joints and gaps that may experience movement.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </span>
+                <span>Can waterproofing chemicals stop existing water leakage?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Suitable waterproofing systems may help address leakage after its source is identified. Structural cracks,
+              damaged joints and drainage issues may require additional repair measures.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <path d="M8 10h8M8 14h5" />
+                  </svg>
+                </span>
+                <span>What is the purpose of concrete admixtures?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Concrete admixtures are added to concrete mixes to modify properties such as workability, water demand and
+              durability, depending on the specific formulation.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M3 20V10L8.5 13V10L14 13V5H19.5V20H3Z" />
+                  </svg>
+                </span>
+                <span>Does Shawar supply waterproofing chemicals for commercial projects?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Builders, contractors and dealers can contact Shawar Chemicals for commercial project requirements, bulk
+              quotations and product selection guidance.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path
+                      d="M12 21C12 21 19 14.8 19 9.5C19 5.6 15.9 2.5 12 2.5C8.1 2.5 5 5.6 5 9.5C5 14.8 12 21 12 21Z" />
+                    <circle cx="12" cy="9.5" r="2.5" />
+                  </svg>
+                </span>
+                <span>Where is Shawar Chemicals located?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Shawar Chemicals has an office in Zirakpur, Punjab, near Chandigarh, and a manufacturing unit in Narwana,
+              Haryana, India.
+            </div>
+          </div>
+
+          <div class="sc-faq-item">
+            <button type="button" class="sc-faq-btn" aria-expanded="false">
+              <span class="sc-faq-btn__left">
+                <span class="sc-faq-btn__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                </span>
+                <span>How can I get waterproofing chemical prices?</span>
+              </span>
+              <svg class="sc-faq-btn__chev" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="sc-faq-panel">
+              Contact our team with your required product, quantity and project details to request a quotation.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Protect Today. Build for Tomorrow. -->
+    <section class="sc-wp-closing" aria-label="Protect Today Build for Tomorrow">
+      <div class="sc-container">
+        <h2 class="sc-wp-closing__title">Protect Today. Build for Tomorrow.</h2>
+        <p class="sc-wp-closing__desc">
+          Choose Shawar Chemicals for professional waterproofing and construction protection solutions.
+        </p>
+        <div class="sc-wp-closing__actions">
+          <a href="contact-us.html" class="sc-btn-gold">Contact Our Team <span
+              aria-hidden="true">&rarr;</span></a>
+          <a href="tel:+917973743874" class="sc-btn-cream">Call: +91 7973743874</a>
+        </div>
+        <p class="sc-wp-closing__signoff">Shawar Chemicals &mdash; Building Trust. Protecting Structures.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Footer -->
+  <footer class="sc-footer" id="scFooter">
+    <div class="sc-footer__surface">
+      <div class="sc-footer__main">
+
+        <div class="sc-footer__col">
+          <a href="index.html" class="sc-footer__brand-lockup">
+            <img src="https://shawar.org/wp-content/uploads/2026/08/shawar-logo.png" alt="Shawar Chemicals Logo"
+              class="sc-footer__logo" loading="lazy">
+            <div>
+              <span class="sc-footer__brand-title">Shawar Chemicals</span>
+              <span class="sc-footer__brand-sub">Helping Hands with Helping Hearts.</span>
+            </div>
+          </a>
+
+          <p class="sc-footer__tagline">Build With Shawar</p>
+          <p class="sc-footer__about">At Shawar Chemicals, we provide high-quality construction chemical solutions.</p>
+          <div class="sc-footer__brand-rule" aria-hidden="true"></div>
+
+          <div class="sc-footer__hours-head">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" stroke="#7d4a1d" stroke-width="1.8" />
+              <path d="M12 7V12.2L15.5 14.2" stroke="#7d4a1d" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <span>Business Hours</span>
+          </div>
+          <p class="sc-footer__hours-text">
+            Mon &ndash; Sat : 8:00 AM &ndash; 5:30 PM<br>
+            Sunday : Closed
+          </p>
+        </div>
+
+        <div class="sc-footer__col">
+          <h3 class="sc-footer__heading">Office in Punjab</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <div class="sc-footer__info-list">
+            <div class="sc-footer__info-item">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 21C12 21 19 14.8 19 9.5C19 5.6 15.9 2.5 12 2.5C8.1 2.5 5 5.6 5 9.5C5 14.8 12 21 12 21Z"
+                    stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="9.5" r="2.7" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+              <span>Zirakpur, Punjab &ndash; 140603,<br>India</span>
+            </div>
+
+            <div class="sc-footer__info-item">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6.6 3.5H9.8L11.3 7.3L9.3 8.8C10.5 11.2 12.8 13.5 15.2 14.7L16.7 12.7L20.5 14.2V17.4C20.5 18.8 19.3 20 17.9 20C10.5 19.5 4.5 13.5 4 6.1C4 4.7 5.2 3.5 6.6 3.5Z"
+                    stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <a href="tel:+917973743874" class="sc-footer__link">+91 7973743874</a><br>
+                <a href="tel:+917973743869" class="sc-footer__link">+91 7973743869</a>
+              </div>
+            </div>
+
+            <div class="sc-footer__info-item">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M3.5 6L12 13L20.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <a href="mailto:Shawarconchem@gmail.com" class="sc-footer__link">Shawarconchem@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sc-footer__col">
+          <h3 class="sc-footer__heading">Our Services</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <div class="sc-footer__services">
+            <a href="tile-adhesives.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4L21 8.5L12 13L3 8.5L12 4Z" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M3 12.5L12 17L21 12.5M3 16.5L12 21L21 16.5" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" />
+                </svg>
+              </span>
+              <span>Tile Adhesives</span>
+            </a>
+
+            <a href="waterproofing.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3.5C12 3.5 6 10.5 6 14.5C6 17.8 8.7 20.5 12 20.5C15.3 20.5 18 17.8 18 14.5C18 10.5 12 3.5 12 3.5Z"
+                    stroke="currentColor" stroke-width="1.7" />
+                </svg>
+              </span>
+              <span>Waterproofing</span>
+            </a>
+
+            <a href="epoxy.html" class="sc-footer__service-link">
+              <span class="sc-footer__icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4L21 9.5L12 15L3 9.5L12 4Z" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M7.5 6.8L16.5 12.2M16.5 6.8L7.5 12.2" stroke="currentColor" stroke-width="1.4" />
+                  <path d="M3 14.5L12 20L21 14.5" stroke="currentColor" stroke-width="1.7" />
+                </svg>
+              </span>
+              <span>Epoxy Flooring</span>
+            </a>
+
+              <a href="grouting.html" class="sc-footer__service-link">
+                <span class="sc-footer__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="4" width="16" height="16" rx="1.5" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M12 4V20M4 12H20" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                </span>
+                <span>Epoxy Grout</span>
+              </a>
+
+              <a href="https://shawar.org/products-shawar-construction-solution/" class="sc-footer__service-link">
+                <span class="sc-footer__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 17L15 7L17.5 9.5L7.5 19.5L4 20L5 17Z" stroke="currentColor" stroke-width="1.7"
+                      stroke-linejoin="round" />
+                    <path d="M16.5 8.5L20 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span>PU Sealant</span>
+              </a>
+
+              <a href="https://shawar.org/products-shawar-construction-solution/" class="sc-footer__service-link">
+                <span class="sc-footer__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 15C5 10.6 8.1 7 12 7C15.9 7 19 10.6 19 15" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M3.5 15H20.5M12 7V11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span>Curing Compound</span>
+              </a>
+
+              <a href="https://shawar.org/products-shawar-construction-solution/" class="sc-footer__service-link">
+                <span class="sc-footer__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 7H14L15.5 11.5V19.5H7.5V11.5L9 7Z" stroke="currentColor" stroke-width="1.7"
+                      stroke-linejoin="round" />
+                    <path d="M9.5 7V4.5H15.5M18 5.5H20" stroke="currentColor" stroke-width="1.7"
+                      stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span>Tile Cleaners</span>
+              </a>
+
+              <a href="epoxy.html" class="sc-footer__service-link">
+                <span class="sc-footer__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path d="M7.5 5H10.5M9 5V9.5L5.5 18.5H12.5L9 9.5M14.5 5H17.5M16 5V9.5L12.8 18.5H19.2L16 9.5"
+                      stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span>Resin &amp; Hardener</span>
+              </a>
+
+              <a href="https://shawar.org/products-shawar-construction-solution/" class="sc-footer__service-link">
+                <span class="sc-footer__icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 17L13.5 8.5L17.5 12.5L9 21H5V17Z" stroke="currentColor" stroke-width="1.7"
+                      stroke-linejoin="round" />
+                    <path d="M15.5 10.5L19 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span>Tiling Tools</span>
+              </a>
+          </div>
+        </div>
+
+        <div class="sc-footer__col">
+          <h3 class="sc-footer__heading">Manufacturing Unit</h3>
+          <div class="sc-footer__underline" aria-hidden="true"></div>
+
+          <div class="sc-footer__info-item">
+            <span class="sc-footer__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3 20V10L8.5 13V10L14 13V5H19.5V20H3Z" stroke="currentColor" stroke-width="1.7"
+                  stroke-linejoin="round" />
+                <path d="M6.5 16H8.5M10.5 16H12.5M14.5 16H16.5" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" />
+              </svg>
+            </span>
+            <span>3653 UE, Narwana,<br>Haryana &ndash; 126116,<br>India</span>
+          </div>
+
+          <div class="sc-footer__col-rule" aria-hidden="true"></div>
+
+          <a href="https://shawar.org/privacy-policy/" class="sc-footer__service-link"
+            style="font-size:16px; font-weight:600;">
+            <span class="sc-footer__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M6 4H13L17 8V19H6V4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M9 10H14M9 13.5H12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <path
+                  d="M16.5 14.5L19.5 15.8V18.2C19.5 19.7 18.2 21 16.5 21.5C14.8 21 13.5 19.7 13.5 18.2V15.8L16.5 14.5Z"
+                  fill="#faf6ef" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </span>
+            <span>Privacy Policy</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="sc-footer__bottom">
+      <div class="sc-footer__bottom-inner">
+        <p class="sc-footer__copy">&copy; 2026 Shawar Chemicals. All Rights Reserved.</p>
+
+        <div class="sc-footer__socials">
+          <span class="sc-footer__social-sep" aria-hidden="true"></span>
+
+          <a href="https://www.instagram.com/shawar.chemicals/" target="_blank" rel="noopener noreferrer"
+            class="sc-footer__social-link" aria-label="Shawar Chemicals on Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+
+          <a href="https://www.facebook.com/p/Shawar-Chemicals-61592135211966/" target="_blank"
+            rel="noopener noreferrer" class="sc-footer__social-link" aria-label="Shawar Chemicals on Facebook"
+            style="border-radius:999px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.17 2.1 15.94 2 14.64 2C11.93 2 10 3.66 10 6.7V9.5H7V13.5H10V22H14V13.5Z" />
+            </svg>
+          </a>
+
+          <a href="https://in.linkedin.com/company/shawar-conchem" target="_blank" rel="noopener noreferrer"
+            class="sc-footer__social-link" aria-label="Shawar Chemicals on LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M6.5 8.5C5.4 8.5 4.5 7.6 4.5 6.5C4.5 5.4 5.4 4.5 6.5 4.5C7.6 4.5 8.5 5.4 8.5 6.5C8.5 7.6 7.6 8.5 6.5 8.5ZM4.8 19.5V10H8.2V19.5H4.8ZM10.3 10H13.5V11.3C14 10.4 15.2 9.7 16.7 9.7C19.6 9.7 20.5 11.5 20.5 14.1V19.5H17.1V14.7C17.1 13.4 16.7 12.6 15.5 12.6C14.3 12.6 13.7 13.4 13.7 14.7V19.5H10.3V10Z" />
+            </svg>
+          </a>
+
+          <a href="https://www.youtube.com/@ShawarChemicals" target="_blank" rel="noopener noreferrer"
+            class="sc-footer__social-link" aria-label="Shawar Chemicals on YouTube">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M21.6 7.2C21.4 6.3 20.7 5.6 19.8 5.4C18.2 5 12 5 12 5C12 5 5.8 5 4.2 5.4C3.3 5.6 2.6 6.3 2.4 7.2C2 8.8 2 12 2 12C2 12 2 15.2 2.4 16.8C2.6 17.7 3.3 18.4 4.2 18.6C5.8 19 12 19 12 19C12 19 18.2 19 19.8 18.6C20.7 18.4 21.4 17.7 21.6 16.8C22 15.2 22 12 22 12C22 12 22 8.8 21.6 7.2ZM10 15V9L15.2 12L10 15Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const header = document.getElementById('scHeader');
+      const dropdown = header.querySelector('[data-sc-dropdown]');
+      const dropdownBtn = dropdown.querySelector('.sc-dropdown__trigger');
+      const menuToggle = document.getElementById('scMenuToggle');
+      const mobilePanel = document.getElementById('scMobilePanel');
+      const mobileProducts = document.getElementById('scMobileProducts');
+      const mobileProductsBtn = mobileProducts.querySelector('.sc-mobile-accordion__trigger');
+
+      const onScroll = () => {
+        header.classList.toggle('is-scrolled', window.scrollY > 10);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      const setDropdown = (open) => {
+        dropdown.classList.toggle('is-open', open);
+        dropdownBtn.setAttribute('aria-expanded', String(open));
+      };
+
+      dropdownBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setDropdown(!dropdown.classList.contains('is-open'));
+      });
+
+      dropdown.addEventListener('mouseenter', () => {
+        if (window.matchMedia('(hover: hover)').matches) setDropdown(true);
+      });
+
+      dropdown.addEventListener('mouseleave', () => {
+        if (window.matchMedia('(hover: hover)').matches) setDropdown(false);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!dropdown.contains(e.target)) setDropdown(false);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          setDropdown(false);
+          if (mobilePanel.classList.contains('is-open')) {
+            mobilePanel.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        }
+      });
+
+      menuToggle.addEventListener('click', () => {
+        const isOpen = mobilePanel.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileProductsBtn.addEventListener('click', () => {
+        const isOpen = mobileProducts.classList.toggle('is-open');
+        mobileProductsBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      // FAQ Accordion
+      const faqRoot = document.querySelector('[data-sc-faq]');
+      if (faqRoot) {
+        const items = faqRoot.querySelectorAll('.sc-faq-item');
+        items.forEach((item) => {
+          const btn = item.querySelector('.sc-faq-btn');
+          btn.addEventListener('click', () => {
+            const willOpen = !item.classList.contains('is-open');
+            items.forEach((other) => {
+              other.classList.remove('is-open');
+              other.querySelector('.sc-faq-btn').setAttribute('aria-expanded', 'false');
+            });
+            if (willOpen) {
+              item.classList.add('is-open');
+              btn.setAttribute('aria-expanded', 'true');
+            }
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
